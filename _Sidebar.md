@@ -1,1 +1,1 @@
-* [Home](https://pages.github.com/).
+* [Home](https://github.com/Astarum/placeholder/wiki)
