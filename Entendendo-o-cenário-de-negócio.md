@@ -4,9 +4,13 @@
 
 * 
 
-## Responsáveis de pessoas com deficiência
+## Idosos
 
-* Esse serviço é uma alternativa para responsáveis de pessoas com deficiência e precisem de algum cuidado para uma data específica, por exemplo.
+*
+
+## Responsáveis de pessoas com deficiência ou idosos
+
+* Esse serviço é uma alternativa para responsáveis de pessoas com deficiência ou idosos e precisam de algum cuidado para uma data específica, por exemplo.
 
 # Prestadores de serviço
 
