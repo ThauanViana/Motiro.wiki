@@ -2,7 +2,7 @@
 
 ## Pessoas com deficiência
 
-* Para pessoas com um 
+* Ideal para pessoas com algum tipo de deficiência que precisem de cuidado por algum período específico, por exemplo.
 
 ## Responsáveis de pessoas com deficiência ou idosos
 
