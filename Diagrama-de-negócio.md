@@ -1,8 +1,9 @@
 # Diagrama de Atividades
-![chrome_dNQYbAeeZ5](https://github.com/Astarum/placeholder/assets/97410682/2f73982e-eba9-4a4e-9205-91b422dfae23)
+![ImageGlass_gMkLFzwu1e](https://github.com/Astarum/Empresa/assets/97410682/cfada6f3-e536-42d3-9fca-e637206dd075)
 
 # Cadastro de cuidador 
-![chrome_mCBnfFT9Yj](https://github.com/Astarum/placeholder/assets/97410682/1e3bf015-96ca-4993-9ab9-e925cc23eee7)
+![ImageGlass_wAhPEIPfOq](https://github.com/Astarum/Empresa/assets/97410682/82dd79dc-a52e-4cc8-990f-e45676782050)
 
 # Cadastro de cliente
-![chrome_mNjqvV7ubc](https://github.com/Astarum/placeholder/assets/97410682/ed7e2b56-9770-43e1-86fb-47c54a87fa1f)
+![ImageGlass_x6mh9gqwwJ](https://github.com/Astarum/Empresa/assets/97410682/b2f8642f-812c-4140-b7b1-b1f293288e01)
+
