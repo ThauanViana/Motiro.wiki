@@ -2,15 +2,15 @@
 
 ## Pessoas com deficiência
 
-* 
-
-## Idosos
-
-*
+* Para pessoas com um 
 
 ## Responsáveis de pessoas com deficiência ou idosos
 
-* Esse serviço é uma alternativa para responsáveis de pessoas com deficiência ou idosos e precisam de algum cuidado para uma data específica, por exemplo.
+* Esse serviço é uma alternativa para responsáveis de pessoas com deficiência ou idosos e precisam de algum cuidado para uma data específica ou por um período mais extenso de tempo, por exemplo.
+
+## Pessoas com alguma limitação temporária
+
+* Interessante para pessoas com sofreram algum acidente por exemplo, e precisam de cuidados por tempo limitado.
 
 # Prestadores de serviço
 
