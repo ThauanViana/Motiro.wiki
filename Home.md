@@ -1,1 +1,1 @@
-Welcome to the placeholder wiki!
+(Banner da empresa)
