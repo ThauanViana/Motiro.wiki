@@ -10,7 +10,9 @@
 
 ## Pessoas com alguma limitação temporária
 
-* Interessante para pessoas com sofreram algum acidente por exemplo, e precisam de cuidados por tempo limitado.
+* Interessante para pessoas com sofreram algum acidente por exemplo, e precisam de cuidados por tempo limitado. 
+
+#
 
 # Prestadores de serviço
 
