@@ -2,7 +2,7 @@
 
 ## Pessoas com deficiência
 
-* Ideal para pessoas com algum tipo de deficiência que precisem de cuidado por algum período específico, por exemplo.
+* Ideal para pessoas com algum tipo de deficiência e que tenha dificuldades para realizar suas tarefas diárias.
 
 ## Responsáveis de pessoas com deficiência ou idosos
 
@@ -10,7 +10,7 @@
 
 ## Pessoas com alguma limitação temporária
 
-* Interessante para pessoas com sofreram algum acidente por exemplo, e precisam de cuidados por tempo limitado. 
+* Interessante para pessoas que sofreram um acidente por exemplo, e devido a isso adquiriram uma limitação temporária, necessitando assim, de ajuda para realizar suas tarefas.
 
 #
 
