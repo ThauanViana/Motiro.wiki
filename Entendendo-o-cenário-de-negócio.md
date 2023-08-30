@@ -16,4 +16,4 @@
 
 ## Cuidador
 
-* Interessante como forma de renda de extra.
+* Interessante como forma de adquirir mais experiência nesse ramo e também como forma de renda extra.
