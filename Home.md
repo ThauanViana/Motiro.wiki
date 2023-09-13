@@ -1,4 +1,4 @@
-![logo](https://github.com/Astarum/Motiro/assets/97410682/8d690aff-af4d-4ef0-9958-453577cd5dcf)
+![logo](https://github.com/Astarum/Motiro/assets/97410682/0ad7f45d-a190-4e8f-a832-c09ee5878f27)
 
 
 Feito por:
