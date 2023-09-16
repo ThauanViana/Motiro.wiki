@@ -8,5 +8,5 @@
 
 # Cadastro de cliente
 * Diagrama que mostra o processo de cadastro do cliente
-![cadastrocliente](https://github.com/Astarum/Motiro/assets/97410682/f3bb1856-b5d5-48a3-89f0-cd71be8ff343)
+![ImageGlass_MelzQ7M2Rl](https://github.com/ThauanViana/Motiro/assets/97410682/8c8fb323-f95a-4d6b-9521-1eae36d96e33)
 
