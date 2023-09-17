@@ -19,6 +19,11 @@
 <font size = '5'>(Feito por Thauan)</font>  
 ![O9qEsRyHek](https://github.com/ThauanViana/Motiro/assets/97410682/636964eb-232e-467e-94af-476232000e41)
 
+* ## Histórico de pedidos
+<font size = '5'>(Feitas por Thauan)</font>  
+![NGKPMqtyV0](https://github.com/ThauanViana/Motiro/assets/97410682/93730fb7-8233-484a-9989-0849000777e3)
+![t5eeo7jHNl](https://github.com/ThauanViana/Motiro/assets/97410682/c76c8418-b317-4caa-be9a-389f72a3a592)
+
 ##
 
 # Desktop
