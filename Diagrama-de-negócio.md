@@ -1,12 +1,13 @@
 # Diagrama de Atividades
 * Diagrama que envolve todas as ações dentro do processo de solicitação de cuidador
-![diagramaatividades](https://github.com/Astarum/Motiro/assets/97410682/e59466c0-7564-4707-acf1-901a9c20e6be)
+![ImageGlass_fggfe2n58k](https://github.com/ThauanViana/Motiro/assets/97410682/019ddd6d-3712-43c5-9c7d-272494cddd7c)
 
 # Cadastro de cuidador 
 * Diagrama que mostra as ações pertinentes ao cadastro do cuidador
-![cadastrocuidador](https://github.com/Astarum/Motiro/assets/97410682/019c6453-af04-4c59-bb3a-dd7968e34cc9)
+![ImageGlass_Yw15N0nN5b](https://github.com/ThauanViana/Motiro/assets/97410682/467200c1-c7af-4bc4-845f-405ce5891e0a)
 
 # Cadastro de cliente
 * Diagrama que mostra o processo de cadastro do cliente
-![ImageGlass_MelzQ7M2Rl](https://github.com/ThauanViana/Motiro/assets/97410682/8c8fb323-f95a-4d6b-9521-1eae36d96e33)
+![ImageGlass_WAcCYuA3hI](https://github.com/ThauanViana/Motiro/assets/97410682/8728c9de-f394-46f3-943c-92858ad174de)
+
 
