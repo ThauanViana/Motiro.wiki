@@ -8,3 +8,6 @@
 
 #
 * [Protótipos](https://github.com/Astarum/Motiro/wiki/Protótipos)
+
+#
+* [Diagrama de Casos de Uso](https://github.com/ThauanViana/Motiro/wiki/Diagrama-de-Casos-de-Uso)
