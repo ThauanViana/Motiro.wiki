@@ -16,7 +16,6 @@
 <font size = '5'>(Feitas por Thauan)</font>   
 ![fEq2R7phUV](https://github.com/ThauanViana/Motiro/assets/97410682/f29d9402-5eee-40d4-894f-5371072f8e79)
 ![XzOw1o0Mdt](https://github.com/ThauanViana/Motiro/assets/97410682/2ae5b074-f45b-420d-bcc1-20be641786a2)
-![OTTX2MQz0w](https://github.com/ThauanViana/Motiro/assets/97410682/77dd7e46-2835-4faf-8df7-ec142b6366b3)
 ![UmQWg2rZH8](https://github.com/ThauanViana/Motiro/assets/97410682/0c857aac-cf64-4524-b91e-154e5d8aec26)
 ![mhISL5BOPC](https://github.com/ThauanViana/Motiro/assets/97410682/f131043c-e756-475a-9481-d464e0cc7576)
 ![vDGANdKNcg](https://github.com/ThauanViana/Motiro/assets/97410682/572b4097-0347-4933-b11c-91784621825e)
