@@ -1,6 +1,6 @@
 # Diagrama de Atividades
 * Diagrama que envolve todas as ações dentro do processo de solicitação de cuidador
-![ImageGlass_fggfe2n58k](https://github.com/ThauanViana/Motiro/assets/97410682/019ddd6d-3712-43c5-9c7d-272494cddd7c)
+![ImageGlass_wbHDgzJw7R](https://github.com/ThauanViana/Motiro/assets/97410682/7408b7ab-ee02-4005-a1b7-7cb3bf3bf827)
 
 # Cadastro de cuidador 
 * Diagrama que mostra as ações pertinentes ao cadastro do cuidador
