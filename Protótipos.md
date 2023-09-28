@@ -26,13 +26,15 @@
 ![xkoBuotsRO](https://github.com/ThauanViana/Motiro/assets/97410682/6d90cd78-7b9b-464d-814a-6c7ee49a34e2)
 ![dAjQe5tKCX](https://github.com/ThauanViana/Motiro/assets/97410682/f4850079-4827-4751-b6d9-7d5f682dfdfe)
 
-* Finalizando a solicitação
+* Finalizando a solicitação  
+
 ![oSvQRYf6CH](https://github.com/ThauanViana/Motiro/assets/97410682/30f59ddc-8f63-4b1a-812d-bdf9469c3863)
 
-* Seção para entrar em contato com o cuidador
+* Seção para entrar em contato com o cuidador  
+
 ![XO6qOG8t98](https://github.com/ThauanViana/Motiro/assets/97410682/3c2b6c6e-915f-40b0-b0fa-20c206347768)
 
-* Pagamento
+* Pagamento  
 ![apWbKw5vBJ](https://github.com/ThauanViana/Motiro/assets/97410682/fda9eecf-7587-4e0d-aac8-f0e343193396)
 ![f8tMIo73gK](https://github.com/ThauanViana/Motiro/assets/97410682/832cce9d-6ee3-4bcf-b59e-6a8cf24d8196)
 
