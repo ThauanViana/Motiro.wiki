@@ -28,9 +28,11 @@
 
 * Outro caminho para continuar a solicitação  
 
-![IQYfTs9bVm](https://github.com/ThauanViana/Motiro/assets/97410682/047dbb54-31ea-4e4a-b4f0-0a105b3000dc)
-![xkoBuotsRO](https://github.com/ThauanViana/Motiro/assets/97410682/6d90cd78-7b9b-464d-814a-6c7ee49a34e2)
-![dAjQe5tKCX](https://github.com/ThauanViana/Motiro/assets/97410682/f4850079-4827-4751-b6d9-7d5f682dfdfe)
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/047dbb54-31ea-4e4a-b4f0-0a105b3000dc" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/6d90cd78-7b9b-464d-814a-6c7ee49a34e2" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f4850079-4827-4751-b6d9-7d5f682dfdfe" width="33%">
+</p>
 
 * Finalizando a solicitação  
 
