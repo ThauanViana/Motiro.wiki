@@ -9,7 +9,7 @@
 
 * ## Home
 <font size = '5'>(Feito por Thauan)</font>  
-<p align="center">
+<p>
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e849ec27-b67f-4ebc-9b01-d7d0fbc558c2" />
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" />
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" />
