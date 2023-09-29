@@ -9,9 +9,11 @@
 
 * ## Home
 <font size = '5'>(Feito por Thauan)</font>  
-![chrome_yUUlQ8mhn0](https://github.com/ThauanViana/Motiro/assets/97410682/af60d2ce-a9bf-4f44-b0d3-d411317c38d8)
-![3bi0OImls4](https://github.com/ThauanViana/Motiro/assets/97410682/e849ec27-b67f-4ebc-9b01-d7d0fbc558c2)
-![9RtaBhAuY1](https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7)
+<p align="center">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e849ec27-b67f-4ebc-9b01-d7d0fbc558c2" />
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" />
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" />
+</p>
 
 * ## Solicitação de cuidador
 <font size = '5'>(Feitas por Thauan)</font>   
