@@ -2,13 +2,13 @@
 * Faz o cadastro no aplicativo com seus dados pessoais (nome; CPF; endereço).
 * Faz a solicitação de cuidador informando se o cuidado é direcionado a um idoso ou uma pessoa com deficiência, em caso de deficiente, adicionar o laudo.
 * Faz a escolha do cuidador.
-* Escolhe se deseja entrar em contato com o cuidador ou não.
 * Realiza o pagamento.
+* Pode conversar com o cuidador se desejar.
 
 ## Cuidador
 * Faz o cadastro no aplicativo com seus dados pessoas (nome; CPF; endereço) e profissionais (currículo).
 * Escolhe se aceita o pedido ou não.
-* Escolhe se deseja entrar em contato com o cliente ou não.
+* Pode conversar com o cliente se quiser.
 
 ## Empresa
 * Avalia as informações de cadastro do cuidador.
