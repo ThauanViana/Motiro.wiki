@@ -14,6 +14,6 @@
 * Avalia as informações de cadastro do cuidador.
 * Verifica as informações do cliente.
 * Disponibiliza uma lista com cuidadores que mais se adequa ao pedido do cliente.
-* Disponibiliza uma interface de mensagens para o cuidador e o cliente.
+* Disponibiliza um espaço caso o cuidador queira conversar com o cliente e vice-versa.
 * Gerencia o pagamento.
 * Oferece suporte ao cliente e ao cuidador.
