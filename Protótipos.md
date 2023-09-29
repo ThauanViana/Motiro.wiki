@@ -27,6 +27,7 @@
 ![yxZLZc3in8](https://github.com/ThauanViana/Motiro/assets/97410682/8431e6ab-6ad5-4184-85ce-5274cc57399b)
 
 * Outro caminho para continuar a solicitação  
+  
 ![FeHmyyiyYJ](https://github.com/ThauanViana/Motiro/assets/97410682/8a531cb0-efc7-4fb6-8389-ac2d80cf931e)  
 <p align="left">
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/efd4e2f3-b5ba-4319-8ab3-c7ba61202e13" width="33%">
@@ -40,9 +41,11 @@
 
 * Seção para entrar em contato com o cuidador  
 
-![XO6qOG8t98](https://github.com/ThauanViana/Motiro/assets/97410682/3c2b6c6e-915f-40b0-b0fa-20c206347768)
+![XO6qOG8t98](https://github.com/ThauanViana/Motiro/assets/97410682/3c2b6c6e-915f-40b0-b0fa-20c206347768)  
 
+  
 * Pagamento  
+   
 ![apWbKw5vBJ](https://github.com/ThauanViana/Motiro/assets/97410682/fda9eecf-7587-4e0d-aac8-f0e343193396)
 ![f8tMIo73gK](https://github.com/ThauanViana/Motiro/assets/97410682/832cce9d-6ee3-4bcf-b59e-6a8cf24d8196)
 
@@ -54,10 +57,13 @@
 ![chrome_ePS2eU5u7k](https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461)
 
 * Atalho para o chat  
-![1aPX6ngUfK](https://github.com/ThauanViana/Motiro/assets/97410682/9440917b-1b15-437d-a508-085a73a24cf3)
-![6pv3llbWO0](https://github.com/ThauanViana/Motiro/assets/97410682/cb1f499b-4408-46d6-939e-3ae374cf87d1)
-![chrome_ePS2eU5u7k](https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461)
 
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/9440917b-1b15-437d-a508-085a73a24cf3" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/cb1f499b-4408-46d6-939e-3ae374cf87d1" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e3217ed4-4d0a-4811-a178-b2f372b26293" width="33%">
+</p>
+ 
 ##
 
 # Desktop
