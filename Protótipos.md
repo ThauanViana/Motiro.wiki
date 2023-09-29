@@ -11,7 +11,7 @@
 <font size = '5'>(Feito por Thauan)</font>  
 
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e849ec27-b67f-4ebc-9b01-d7d0fbc558c2" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/c6ce1818-6603-461e-89ec-0da7c6db5255" width="33%">
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" width="33%">
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" width="33%">
 </p>
@@ -81,26 +81,46 @@
 
 * ## Seção da interface de mensagens
 <font size = '5'>(Feito por Alisson)</font>  
-![HwIVtg4RiG](https://github.com/ThauanViana/Motiro/assets/97410682/0b78c904-a83c-4710-92c4-61073cd68e23)
+![21iIHPqbMY](https://github.com/ThauanViana/Motiro/assets/97410682/c5fc0c3d-e691-473e-8650-32300d5dd81f)
 
 * ## Seção de agenda
 <font size = '5'>(Feitas por Thauan)</font>
 
-* Agenda default
-![iaHwYFwaUz](https://github.com/ThauanViana/Motiro/assets/97410682/445e0127-5f7d-4bcd-99f3-e9a9f2686666)  
+* Agenda padrão  
 
-* Configuração de horário de atendimento
-![lZEN6ZXnEW](https://github.com/ThauanViana/Motiro/assets/97410682/feea90f6-6b3b-4170-a8ae-25fde79de506)
-![R6yO59OhqB](https://github.com/ThauanViana/Motiro/assets/97410682/6d2720d5-16f9-46bb-af03-5640ae6a5e2c)
-![chrome_RjFi9Wcs9q](https://github.com/ThauanViana/Motiro/assets/97410682/ba74e147-7376-48e1-8e9e-5ca30fff4b01)
-![xeWqCiY03W](https://github.com/ThauanViana/Motiro/assets/97410682/ea31a0b1-1221-4085-ab7b-6b87c65f3fe4)
-![ALqqebiWPs](https://github.com/ThauanViana/Motiro/assets/97410682/711117c5-f183-48d9-bdb4-a2c90f03f3ed)
+![M9eiSFEIkr](https://github.com/ThauanViana/Motiro/assets/97410682/3fd3e76f-f489-4147-95ff-797f9a0790bf)
 
-* Agenda com pedidos
-![4x0WDikRym](https://github.com/ThauanViana/Motiro/assets/97410682/b2957743-30cf-412f-9874-de1a89cf004a)
-![xeIVje7Hct](https://github.com/ThauanViana/Motiro/assets/97410682/191203c3-56aa-4dd9-896d-1b1779158ac7)
-![7rasrw3opc](https://github.com/ThauanViana/Motiro/assets/97410682/b1362a78-de94-4180-b8ba-ff9c865dbcbe)
-![UDixQrE2pM](https://github.com/ThauanViana/Motiro/assets/97410682/9d4dea88-322e-4387-98b7-66591bfc449b)
+* Configuração de horário de atendimento  
+  
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/ad03d343-825e-44bc-918e-73ca3740ffb3" width="45%">
+  
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/d034ef12-0574-4af6-a060-84bb9a0b0ec9" width="45%">
+  
+  
+</p>
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/052dd3ca-847f-4579-ab48-8f1f0733d54a" width="45%">
+  
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/a532e6b5-46b6-4ebb-a621-be3b88165329" width="45%">
+  
+  
+</p>
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/87ee977c-8cc9-43dd-95d6-806a0185a0f6" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/bf499acd-3c9e-4501-9985-deb552c0db6c" width="45%">
+</p>
+
+
+* Agenda com serviços  
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/770f0a3a-3a37-472c-a5ef-4a508893afcc" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/78724181-d187-442e-b62a-ad4f1084a188" width="45%">
+</p>
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f9119879-ed33-4e5c-9b27-f80fa2a36397" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e93cd6f7-12f7-4944-a919-0d58761c1438" width="45%">
+</p>
 
 
 * ## Seção de finanças
