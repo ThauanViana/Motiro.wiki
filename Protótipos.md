@@ -87,39 +87,40 @@
 <font size = '5'>(Feitas por Thauan)</font>
 
 * Agenda padrão  
-
-![M9eiSFEIkr](https://github.com/ThauanViana/Motiro/assets/97410682/3fd3e76f-f489-4147-95ff-797f9a0790bf)
+  
+![miuzidEdTa](https://github.com/ThauanViana/Motiro/assets/97410682/670c7470-e2a5-4a21-b87e-05ac079fef66)
 
 * Configuração de horário de atendimento  
   
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/ad03d343-825e-44bc-918e-73ca3740ffb3" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/9223a8d0-e707-4ca5-8f50-6109e5acedda" width="45%">
   
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/d034ef12-0574-4af6-a060-84bb9a0b0ec9" width="45%">
-  
-  
-</p>
-<p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/052dd3ca-847f-4579-ab48-8f1f0733d54a" width="45%">
-  
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/a532e6b5-46b6-4ebb-a621-be3b88165329" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f07e5265-8fa9-4071-83f7-a6d1640ed5c1" width="45%">
   
   
-</p>
-<p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/87ee977c-8cc9-43dd-95d6-806a0185a0f6" width="45%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/bf499acd-3c9e-4501-9985-deb552c0db6c" width="45%">
 </p>
 
+
+
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e00d1de4-f12c-4741-aa29-3924af0380a7" width="45%">
+  
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/10b47f86-98dd-4395-adeb-f6d661948a71" width="45%">
+    
+</p>
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/dd13f155-7eeb-4e35-89ee-577d0a1614b1" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/75c0ecb8-c58a-49d0-8e54-794ad62f324c" width="45%">
+</p>
 
 * Agenda com serviços  
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/770f0a3a-3a37-472c-a5ef-4a508893afcc" width="45%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/78724181-d187-442e-b62a-ad4f1084a188" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/44d2c706-b53f-4482-8854-5eb03eda3625" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/38dc020d-0a22-412c-a176-98729ed96679" width="45%">
 </p>
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f9119879-ed33-4e5c-9b27-f80fa2a36397" width="45%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e93cd6f7-12f7-4944-a919-0d58761c1438" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/41f8618c-94a6-448a-b4b9-dbf5f255be70" width="45%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/28205d72-755b-4e1b-b834-5cdf7f4c7757" width="45%">
 </p>
 
 
