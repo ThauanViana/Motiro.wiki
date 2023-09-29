@@ -9,20 +9,22 @@
 
 * ## Home
 <font size = '5'>(Feito por Thauan)</font>  
-![chrome_yYdPZZTUwr](https://github.com/ThauanViana/Motiro/assets/97410682/cee2292b-4df1-485d-b684-7ef7ab5d3825) 
-![zOAWh4KL4N](https://github.com/ThauanViana/Motiro/assets/97410682/ab5ffee6-1fa4-4e67-9ed0-a34f7436edd8)
+![chrome_yUUlQ8mhn0](https://github.com/ThauanViana/Motiro/assets/97410682/af60d2ce-a9bf-4f44-b0d3-d411317c38d8)
+![3bi0OImls4](https://github.com/ThauanViana/Motiro/assets/97410682/e849ec27-b67f-4ebc-9b01-d7d0fbc558c2)
+![9RtaBhAuY1](https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7)
 
 * ## Solicitação de cuidador
 <font size = '5'>(Feitas por Thauan)</font>   
 ![fEq2R7phUV](https://github.com/ThauanViana/Motiro/assets/97410682/f29d9402-5eee-40d4-894f-5371072f8e79)
 ![XzOw1o0Mdt](https://github.com/ThauanViana/Motiro/assets/97410682/2ae5b074-f45b-420d-bcc1-20be641786a2)
 ![ANlkAeo7Hd](https://github.com/ThauanViana/Motiro/assets/97410682/ad242c67-ba50-4ddd-96ca-b014a74afaee)
+![chrome_xjGtgOt22R](https://github.com/ThauanViana/Motiro/assets/97410682/025f28e0-79ac-4466-9a57-5f6792be2438)
 ![mhISL5BOPC](https://github.com/ThauanViana/Motiro/assets/97410682/f131043c-e756-475a-9481-d464e0cc7576)
-![vDGANdKNcg](https://github.com/ThauanViana/Motiro/assets/97410682/572b4097-0347-4933-b11c-91784621825e)
+![yxZLZc3in8](https://github.com/ThauanViana/Motiro/assets/97410682/8431e6ab-6ad5-4184-85ce-5274cc57399b)
 
-* Outro caminho para continuar a solicitação
+* Outro caminho para continuar a solicitação  
 
-![1rZjUZVl5A](https://github.com/ThauanViana/Motiro/assets/97410682/98d72686-db7a-499c-b1dc-d9c715ba8019)
+![IQYfTs9bVm](https://github.com/ThauanViana/Motiro/assets/97410682/047dbb54-31ea-4e4a-b4f0-0a105b3000dc)
 ![xkoBuotsRO](https://github.com/ThauanViana/Motiro/assets/97410682/6d90cd78-7b9b-464d-814a-6c7ee49a34e2)
 ![dAjQe5tKCX](https://github.com/ThauanViana/Motiro/assets/97410682/f4850079-4827-4751-b6d9-7d5f682dfdfe)
 
@@ -40,10 +42,15 @@
 
 * ## Histórico de solicitações
 <font size = '5'>(Feitas por Thauan)</font>  
-![eob5XA03rJ](https://github.com/ThauanViana/Motiro/assets/97410682/e36d254c-06b2-40a9-9d3d-31748f1dae05)
-![uhUZilKcxL](https://github.com/ThauanViana/Motiro/assets/97410682/159ae5c9-08d7-4b58-81d6-a510795d9050)
-![CBnJRZmjwO](https://github.com/ThauanViana/Motiro/assets/97410682/c86533fc-0d1f-4c09-8df1-0d1285438100)
-![chrome_tIBnWSwGcD](https://github.com/ThauanViana/Motiro/assets/97410682/0f6e3270-d024-42e3-9cbb-b207fb903bac)
+![YTrJLkDb5a](https://github.com/ThauanViana/Motiro/assets/97410682/6106c9aa-c205-4644-8346-586d21851348)
+![uhUZilKcxL](https://github.com/ThauanViana/Motiro/assets/97410682/a6917b09-4e3a-4713-9853-22569ca88a86)
+![CBnJRZmjwO](https://github.com/ThauanViana/Motiro/assets/97410682/337f295d-5793-4856-b6b0-12e806166a4d)
+![chrome_ePS2eU5u7k](https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461)
+
+* Atalho para o chat  
+![1aPX6ngUfK](https://github.com/ThauanViana/Motiro/assets/97410682/9440917b-1b15-437d-a508-085a73a24cf3)
+![6pv3llbWO0](https://github.com/ThauanViana/Motiro/assets/97410682/cb1f499b-4408-46d6-939e-3ae374cf87d1)
+![chrome_ePS2eU5u7k](https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461)
 
 ##
 
@@ -63,31 +70,35 @@
 
 * ## Seção de agenda
 <font size = '5'>(Feitas por Thauan)</font>
-![sNvV01NJ1d](https://github.com/ThauanViana/Motiro/assets/97410682/1fbbb73c-4e6a-415b-a2bc-da91a0f060b8)
-![arja8TXovy](https://github.com/ThauanViana/Motiro/assets/97410682/10ad2546-8043-44c4-bb28-0303bc35a664)
-![trWWv0ooq9](https://github.com/ThauanViana/Motiro/assets/97410682/c1d2b8ec-ac6c-4c29-a0c1-2a17075acefe)
-![CkWRcbryol](https://github.com/ThauanViana/Motiro/assets/97410682/052b136e-fb86-44a9-b8fc-ea1ce57248f1)
-![7qg0xDYwGE](https://github.com/ThauanViana/Motiro/assets/97410682/0b0d1beb-785d-451d-8b3a-0c724bce7b82)
-![9yVvfujqpT](https://github.com/ThauanViana/Motiro/assets/97410682/c1ab13ac-4c05-40a3-9e5d-efcb6701d8ef)
-![ahZVLkW4QP](https://github.com/ThauanViana/Motiro/assets/97410682/7b40c009-6224-46fa-9e22-d53ab0be5162)
-![hUqmXKp6RT](https://github.com/ThauanViana/Motiro/assets/97410682/447026ea-7cb7-4f11-ad3b-89021af16f36)
-![pUfXg31w8o](https://github.com/ThauanViana/Motiro/assets/97410682/bef813d1-d03d-4f9b-8f6d-8a522999bd5c)
-![dMhlssvwPo](https://github.com/ThauanViana/Motiro/assets/97410682/0325089f-1125-4805-b53c-bb761624f778)
 
-* ## Seção de comunidade
-<font size = '5'>(Feito por João)</font>  
-![VOpSDJm4jZ](https://github.com/ThauanViana/Motiro/assets/97410682/2a7d682f-6fb0-4224-843c-aa4c9c713452)
+* Agenda default
+![iaHwYFwaUz](https://github.com/ThauanViana/Motiro/assets/97410682/445e0127-5f7d-4bcd-99f3-e9a9f2686666)  
+
+* Configuração de horário de atendimento
+![lZEN6ZXnEW](https://github.com/ThauanViana/Motiro/assets/97410682/feea90f6-6b3b-4170-a8ae-25fde79de506)
+![R6yO59OhqB](https://github.com/ThauanViana/Motiro/assets/97410682/6d2720d5-16f9-46bb-af03-5640ae6a5e2c)
+![chrome_RjFi9Wcs9q](https://github.com/ThauanViana/Motiro/assets/97410682/ba74e147-7376-48e1-8e9e-5ca30fff4b01)
+![xeWqCiY03W](https://github.com/ThauanViana/Motiro/assets/97410682/ea31a0b1-1221-4085-ab7b-6b87c65f3fe4)
+![ALqqebiWPs](https://github.com/ThauanViana/Motiro/assets/97410682/711117c5-f183-48d9-bdb4-a2c90f03f3ed)
+
+* Agenda com pedidos
+![4x0WDikRym](https://github.com/ThauanViana/Motiro/assets/97410682/b2957743-30cf-412f-9874-de1a89cf004a)
+![xeIVje7Hct](https://github.com/ThauanViana/Motiro/assets/97410682/191203c3-56aa-4dd9-896d-1b1779158ac7)
+![7rasrw3opc](https://github.com/ThauanViana/Motiro/assets/97410682/b1362a78-de94-4180-b8ba-ff9c865dbcbe)
+![UDixQrE2pM](https://github.com/ThauanViana/Motiro/assets/97410682/9d4dea88-322e-4387-98b7-66591bfc449b)
+
 
 * ## Seção de finanças
 <font size = '5'>(Feito por Alisson)</font>  
-![co5mVF7rs8](https://github.com/ThauanViana/Motiro/assets/97410682/4f6fcbee-0d5f-4277-80c5-55d6123b4232)
+![8KZfY0FLR9](https://github.com/ThauanViana/Motiro/assets/97410682/8ca78f6d-05ee-4337-903a-070386c4a76e)
+
 
 * ## Seção de perfil
 <font size = '5'>(Feito por Alisson)</font>  
-![U8ktDgHQPx](https://github.com/ThauanViana/Motiro/assets/97410682/74dab288-4266-4206-8780-cd521ea65098)
+![Kp3SEhr8XY](https://github.com/ThauanViana/Motiro/assets/97410682/57305a03-35f0-4bcf-8a67-b8f182246baa)
 
 * ## Seção de suporte
 <font size = '5'>(Feito por Alisson)</font>  
-![V4s7FpNgoJ](https://github.com/ThauanViana/Motiro/assets/97410682/a819ed5e-38eb-4c4f-a961-c284f9c99a89)
+![L53MS8PArt](https://github.com/ThauanViana/Motiro/assets/97410682/badb5603-7dad-48df-98c3-528ec9ceff3c)
 
 
