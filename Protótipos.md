@@ -57,11 +57,14 @@
 ![chrome_ePS2eU5u7k](https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461)
 
 * Atalho para o chat  
+    
 
 <p align="left">
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/9440917b-1b15-437d-a508-085a73a24cf3" width="33%">
+  
   <img src="https://github.com/ThauanViana/Motiro/assets/97410682/cb1f499b-4408-46d6-939e-3ae374cf87d1" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/e3217ed4-4d0a-4811-a178-b2f372b26293" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f2ce5f87-6055-4810-944a-f530053b0984" width="33%">
+  
 </p>
  
 ##
