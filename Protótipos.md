@@ -73,7 +73,7 @@
  
 ##
 
-# Desktop
+# Desktop para o cuidador
 
 * ## Seção de pedidos
 <font size = '5'>(Feito por Thauan)</font> 
