@@ -76,16 +76,23 @@
 # Desktop
 
 * ## Seção de pedidos
-<font size = '5'>(Feito por João)</font>  
-![chrome_OLZWVOMh5Q](https://github.com/ThauanViana/Motiro/assets/97410682/9086c3cb-8361-4c01-bb4b-2e442aee14dc)
+<font size = '5'>(Feito por Thauan)</font> 
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/d80783a9-82fe-45cf-9804-bf8c6aec4c46" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/ebb9d2fa-554a-45f7-a558-d042900a6675" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/4932011f-81ee-4e92-ad40-f5192103a229" width="33%">
+</p>
+
+
 
 * ## Seção do histórico
 <font size = '5'>(Feito por João)</font>  
 ![SutKnXAVje](https://github.com/ThauanViana/Motiro/assets/97410682/2ff4f8b1-a34d-4d17-9c41-519df0297d9c)
 
 * ## Seção da interface de mensagens
-<font size = '5'>(Feito por Alisson)</font>  
-![21iIHPqbMY](https://github.com/ThauanViana/Motiro/assets/97410682/c5fc0c3d-e691-473e-8650-32300d5dd81f)
+<font size = '5'>(Feito por Thauan)</font>  
+![chrome_vyJ81DXwub](https://github.com/ThauanViana/Motiro/assets/97410682/864a954b-e28b-4b1e-8a2a-0a44e2b7a3ae)
+
 
 * ## Seção de agenda
 <font size = '5'>(Feitas por Thauan)</font>
@@ -139,6 +146,7 @@
 
 * ## Seção de suporte
 <font size = '5'>(Feito por Alisson)</font>  
-![L53MS8PArt](https://github.com/ThauanViana/Motiro/assets/97410682/badb5603-7dad-48df-98c3-528ec9ceff3c)
+![8G1np8Kx41](https://github.com/ThauanViana/Motiro/assets/97410682/81fb838e-b0e8-43b9-b91d-0ce979bccf2d)
+
 
 
