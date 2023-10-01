@@ -4,6 +4,7 @@
 * Faz a escolha do cuidador.
 * Realiza o pagamento.
 * Pode conversar com o cuidador se desejar.
+* Avalia o serviço realizado pelo cuidador.
 
 ## Cuidador
 * Faz o cadastro no aplicativo com seus dados pessoas (nome; CPF; endereço) e profissionais (currículo).
