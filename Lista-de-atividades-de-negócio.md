@@ -9,7 +9,7 @@
 ## Cuidador
 * Faz o cadastro no aplicativo com seus dados pessoas (nome; CPF; endereço) e profissionais (currículo).
 * Escolhe se aceita o pedido ou não.
-* Pode conversar com o cliente se quiser.
+* Pode conversar com o cliente caso queira.
 
 ## Empresa
 * Avalia as informações de cadastro do cuidador.
