@@ -28,11 +28,11 @@
 
 * Outro caminho para continuar a solicitação  
   
-![FeHmyyiyYJ](https://github.com/ThauanViana/Motiro/assets/97410682/8a531cb0-efc7-4fb6-8389-ac2d80cf931e)  
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/efd4e2f3-b5ba-4319-8ab3-c7ba61202e13" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f5a1cead-4964-4034-ad73-b7c0299bc98a" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/b5e88506-49ed-43e9-b56b-97f67b379aa4" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8a531cb0-efc7-4fb6-8389-ac2d80cf931e" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/efd4e2f3-b5ba-4319-8ab3-c7ba61202e13" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f5a1cead-4964-4034-ad73-b7c0299bc98a" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/b5e88506-49ed-43e9-b56b-97f67b379aa4" width="20%">
 </p>
 
 * Finalizando a solicitação  
@@ -52,10 +52,13 @@
 
 * ## Histórico de solicitações
 <font size = '5'>(Feitas por Thauan)</font>  
-![YTrJLkDb5a](https://github.com/ThauanViana/Motiro/assets/97410682/6106c9aa-c205-4644-8346-586d21851348)
-![uhUZilKcxL](https://github.com/ThauanViana/Motiro/assets/97410682/a6917b09-4e3a-4713-9853-22569ca88a86)
-![CBnJRZmjwO](https://github.com/ThauanViana/Motiro/assets/97410682/337f295d-5793-4856-b6b0-12e806166a4d)
-![chrome_ePS2eU5u7k](https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461)
+
+<p align="left">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/6106c9aa-c205-4644-8346-586d21851348" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/a6917b09-4e3a-4713-9853-22569ca88a86" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/337f295d-5793-4856-b6b0-12e806166a4d" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/c7249d3e-e6ac-4107-a8dc-df94414c9461" width="20%">
+</p>
 
 * Atalho para o chat  
     
