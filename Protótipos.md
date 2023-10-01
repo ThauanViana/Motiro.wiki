@@ -91,7 +91,7 @@
 
 * ## Seção da interface de mensagens
 <font size = '5'>(Feito por Thauan)</font>  
-![chrome_vyJ81DXwub](https://github.com/ThauanViana/Motiro/assets/97410682/760c493e-1037-4082-9aba-610f2d05dc15)
+![nf58hBG1sS](https://github.com/ThauanViana/Motiro/assets/97410682/b514a006-7231-4bc8-8667-9a63669ec830)
 
 
 * ## Seção de agenda
