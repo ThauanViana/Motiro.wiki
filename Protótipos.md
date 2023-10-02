@@ -87,7 +87,20 @@
 
 * ## Seção do histórico
 <font size = '5'>(Feito por João)</font>  
-![SutKnXAVje](https://github.com/ThauanViana/Motiro/assets/97410682/2ff4f8b1-a34d-4d17-9c41-519df0297d9c)
+
+* Serviço em andamento
+
+![Desktop - Histórico - Serviço em andamento](https://github.com/ThauanViana/Motiro/assets/143409074/1accf64d-cbe4-4a54-a489-403bb8c8c7ff)
+
+* Serviços agendados
+
+![Desktop - Histórico - Serviço agendado](https://github.com/ThauanViana/Motiro/assets/143409074/8b2d964e-7ba5-4405-837a-5ac25b5adef2)
+
+* Serviços concluídos
+
+![Desktop - Histórico - Serviço concluido](https://github.com/ThauanViana/Motiro/assets/143409074/bb8cd600-62d9-4c39-907b-e5f1e01dac67)
+
+
 
 * ## Seção da interface de mensagens
 <font size = '5'>(Feito por Thauan)</font>  
