@@ -18,9 +18,8 @@
 
 ---
 ## CSU001 - Fluxo Alternativo
-|  | **CSU001 - Realizar Cadastro** |
+| Ações do Cliente | Ações da Motirõ |
 | -------- | ------- |
-| Atores | $250    |
-| Sumário | $250    |
-| Pré-condições | $80     |
-| Pós-condições  | $420    |
+|  | 4.1 - Os dados foram inseridos incorretamente. |
+|  | 4.1.2 - A Motirõ informa quais dados foram inseridos incorretamente. |
+| | 4.1.3 - Retorna passo 3 do fluxo principal |
