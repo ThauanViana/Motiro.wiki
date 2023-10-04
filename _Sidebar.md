@@ -11,3 +11,8 @@
 ---
 * [Diagrama de Casos de Uso](https://github.com/ThauanViana/Motiro/wiki/Diagrama-de-Casos-de-Uso)
 ---
+* [Especificação | CSU001]()
+* [Especificação | CSU002]()
+* [Especificação | CSU003]()
+* [Especificação | CSU004]()
+* [Especificação | CSU005]()
