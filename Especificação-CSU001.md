@@ -23,3 +23,10 @@
 |  | 4.1 - Os dados foram inseridos incorretamente. |
 |  | 4.1.2 - A Motirõ informa quais dados foram inseridos incorretamente. |
 | | 4.1.3 - Retorna passo 3 do fluxo principal |
+---
+## CSU001 - Fluxo Alternativo
+| Ações do Cliente | Ações da Motirõ |
+| -------- | ------- |
+| 3.1 - O cliente não finaliza o preenchimento de todos dados requisitados. |  |
+|  | 3.1.2 - A Motirõ informa quais dados estão faltando. |
+| | 4.1.3 - Retorna passo 3 do fluxo principal |
