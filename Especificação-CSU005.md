@@ -1,6 +1,6 @@
 |  | **CSU005 - Cliente aciona o suporte** |
 | -------- | ------- |
-| Atores | Cliente/Motirõ |
+| Atores | Cliente |
 | Sumário | O cliente aciona o suporte para ajudar em algum problema. |
 | Pré-condições | |
 | Pós-condições  | |
@@ -8,7 +8,7 @@
 
 ---
 ## CSU005 - Fluxo Principal
-| Ações do Cliente | Ações da Motirõ |
+| Ações do Cliente | Ações do Sistema |
 | -------- | ------- |
 | 1 - Entra no suporte automático. | 2 - Fornece categorias de problemas e pede para especificar qual o problema. |
 | 3 - Seleciona o problema. | 4 - Mostra possíveis soluções para o problema. |
