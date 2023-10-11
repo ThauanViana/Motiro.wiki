@@ -11,7 +11,7 @@
 ---
 * [Diagrama de Casos de Uso](https://github.com/ThauanViana/Motiro/wiki/Diagrama-de-Casos-de-Uso)
 ---
-* [Especificação | CSU002](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU002)
+* [Especificação | CSU002 - Solicitar Cuidador](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU002)
 * [Especificação | CSU003 - Realizar Pagamento](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU003)
 * [Especificação | CSU004 - Avaliar Solicitação](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU004)
 * [Especificação | CSU005](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU005)
