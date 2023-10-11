@@ -1,7 +1,7 @@
 |  | **CSU002 - Solicitar Cuidador** |
 | -------- | ------- |
 | Atores | Cliente |
-| Sumário | Solicita um cuidador. |
+| Sumário | Solicita um cuidador pelo aplicativo. |
 | Pré-condições | O cliente deve estar acessando o aplicativo a partir de uma conta cadastrada. |
 | Pós-condições  | O cliente tem um comprovante da solicitação. A Motirõ tem o registro da solicitação.  |
 
