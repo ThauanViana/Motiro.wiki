@@ -18,7 +18,7 @@
 
 
 ---
-## CSU003 - Fluxo Alternativo
+## CSU003 - Fluxo Alternativo - Pagamento não realizado por erro sistêmico
 5.1 - Pagamento não realizado por erro no processo de transação
 * 5.1.1 - Notifica o cliente da não efetuação do pagamento por algum problema.
 * 5.1.2 - Informa a natureza do problema (conexão, informações de pagamento inválidas, etc) e possíveis formas de o corrigir.
@@ -26,12 +26,11 @@
 
 
 ---
-## CSU003 - Fluxo de exceção
+## CSU003 - Fluxo de exceção - Pagamento não realizado até o tempo limite.
 3.1 - Pagamento não realizado até o tempo limite.
 *  3.1.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
 
-3.2 - Cliente cancela o pagamento.
+---
+## CSU003 - Fluxo de exceção - Pedido cancelado.
+3.2 - Cliente cancela o Pedido .
 * 3.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
-
-4.2 - Confirmação do pagamento não realizada até o tempo limite.
-* 4.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
