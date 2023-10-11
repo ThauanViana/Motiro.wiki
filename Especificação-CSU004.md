@@ -13,7 +13,7 @@
 | 1 - Verifica uma solicitação já concluída. | 2 - Mostra a possibilidade de avaliar a solicitação. |
 | 3 - Avalia a solicitação. | 4 - Atualiza a solicitação com a nova avaliação. |
 | | 5 - Atualiza a nota média das solicitações do cuidador para incluir a nova avaliação. |
-| **Fim do caso de uso. **||
+| ** Fim do caso de uso. **||
 
 
 ---
