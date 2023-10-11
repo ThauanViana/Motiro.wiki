@@ -35,7 +35,7 @@
 ---
 ## CSU007 - Fluxo de Exceção - Cuidador não respondeu a solicitação dentro do tempo limite (24 horas ou até 2 horas antes da solicitação)
 2.1 - O cuidador não respondeu a solicitação. 
-* 2.1.1 - O Sistema notifica o cliente como pedido cancelado e remove da lista de solicitações pendentes do cuidador.
+* 2.1.1 - O Sistema notifica o cliente informando que a solicitação foi cancelada e remove ela da lista de solicitações pendentes do cuidador.
 * 2.1.2 - Fim do caso de uso.
 
 
