@@ -24,15 +24,15 @@
 ## CSU002 - Fluxo Alternativo
 5.1 - Informações necessárias estão faltando.
 * 5.1.1 - A Motirõ alerta o cliente sobre a falta de dados necessários para a validação da solicitação e para acrescentar os dados faltantes.
-* * 5.1.1.1 - Retorna ao passo 3.
+* 5.1.2 - Retorna ao passo 3.
 
 5.2 - Informações necessárias inválidas.
 * 5.2.1 - A Motirõ alerta o cliente sobre a invalidade nas informações disponibilizadas pelo cliente e para corrigir os dados inválidos.
-* * 5.2.1.1 - Retorna ao passo 3.
+* 5.2.2 - Retorna ao passo 3.
 
 6.1 - Não existem cuidadores que atendem os requisitos.
 * 6.1.1 - A Motirõ alerta o cliente sobre a falta de cuidadores que atendam os requisitos do usuário no momento e pede para reavaliar as informações do pedido.
-* * 6.1.1.1 - Retorna ao passo 3.
+* 6.1.2 - Retorna ao passo 3.
 
 
 ---
