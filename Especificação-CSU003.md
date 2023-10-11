@@ -20,23 +20,23 @@
 
 ---
 ## CSU003 - Fluxo Alternativo
-5.1 - Cliente cancela confirmação do pagamento.
-* 5.1.1 - Notifica o cliente que o pagamento não foi efetuado.
-* 5.1.2 - Volta ao passo 2.
+6.1 - Cliente cancela confirmação do pagamento.
+* 6.1.1 - Notifica o cliente que o pagamento não foi efetuado.
+* 6.1.2 - Volta ao passo 2.
 
-6.1 - Pagamento não realizado por erro no processo de transação
-* 6.1.1 - Notifica o cliente da não efetuação do pagamento por algum problema.
-* 6.1.2 - Informa a natureza do problema (conexão, informações de pagamento inválidas, etc) e possíveis formas de o corrigir.
-* 6.1.3 - Retorna ao passo 2.
+7.1 - Pagamento não realizado por erro no processo de transação
+* 7.1.1 - Notifica o cliente da não efetuação do pagamento por algum problema.
+* 7.1.2 - Informa a natureza do problema (conexão, informações de pagamento inválidas, etc) e possíveis formas de o corrigir.
+* 7.1.3 - Retorna ao passo 2.
 
 
 ---
 ## CSU003 - Fluxo de exceção
-3.1 - Pagamento não realizado até o tempo limite.
-* 3.1.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
+4.1 - Pagamento não realizado até o tempo limite.
+* 4.1.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
 
-3.2 - Cliente cancela o pagamento.
-* 3.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
+4.2 - Cliente cancela o pagamento.
+* 4.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
 
-5.2 - Confirmação do pagamento não realizada até o tempo limite.
-* 5.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
+6.2 - Confirmação do pagamento não realizada até o tempo limite.
+* 6.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
