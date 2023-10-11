@@ -14,5 +14,5 @@
 * [Especificação | CSU001](https://github.com/ThauanViana/Motiro/wiki/Especifica%C3%A7%C3%A3o-CSU001)
 * [Especificação | CSU002](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU002)
 * [Especificação | CSU003](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU003)
-* [Especificação | CSU004]()
+* [Especificação | CSU004](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU004)
 * [Especificação | CSU005]()
