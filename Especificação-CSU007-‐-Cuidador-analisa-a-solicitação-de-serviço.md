@@ -31,7 +31,7 @@
 ## CSU007 - Fluxo Alternativo 02 - Cuidador deseja conversar com o cliente antes de aceitar ou recusar a solicitação.
 3.1 - O cuidador deseja contatar o cliente. 
 * 3.1.1 - O Sistema disponibiliza um meio para o cuidador conversar com o cliente e esclarecer suas dúvidas.
-* 3.1.2 - Retorna para o passo 3.
+* 3.1.2 - Retorna para o passo 3 do fluxo principal.
 ---
 ## CSU007 - Fluxo de Exceção - Cuidador não respondeu a solicitação dentro do tempo limite (24 horas ou até 2 horas antes da solicitação)
 2.1 - O cuidador não respondeu a solicitação. 
