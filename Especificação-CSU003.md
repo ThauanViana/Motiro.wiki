@@ -15,7 +15,7 @@
 | 3 - Realiza o pagamento. | 4 - Pede a confirmação da realização do pagamento. |
 | 5 - Confirma a realização do pagamento. | 6 - Verifica o pagamento. |
 | | 7 - Registra o pagamento. |
-| 8 - Recebe o comprovante do pagamento. | **Fim do caso de uso**|
+| 8 - Recebe o comprovante do pagamento. | **Fim do caso de uso.**|
 
 
 ---
