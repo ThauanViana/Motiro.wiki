@@ -7,7 +7,7 @@
 
 
 ---
-## CSU005 - Fluxo Principal
+## CSU007 - Fluxo Principal
 1 - O Cuidador acessa o campo de serviços.  
 
 2 - O Sistema informa ao cuidador todas as informações dos pedidos pendentes.
@@ -21,7 +21,12 @@
 5 - Fim do caso de uso.
 
 ---
-## CSU005 - Fluxo Alternativo
+## CSU007 - Fluxo Alternativo 01 - Cuidador recusa a solicitação.
 3.1 - O Cuidador recusa a solicitação.
 * 3.1.1 - O Sistema notifica o cliente e remove a solicitação da lista de pendentes.
+---
+## CSU007 - Fluxo Alternativo 02 - Cuidador deseja conversar com o cliente antes de aceitar ou recusar a solicitação.
+3.1 - O cuidador deseja contatar o cliente. 
+* 3.1.1 - O Sistema disponibiliza um meio para o cuidador conversar com o cliente e esclarecer suas dúvidas.
+* 3.1.2 - Retorna para o passo 3.
 
