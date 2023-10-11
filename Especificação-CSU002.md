@@ -1,3 +1,5 @@
+## (Feito por João)
+---
 |  | **CSU002 - Solicitar Cuidador** |
 | -------- | ------- |
 | Atores | Cliente |
@@ -18,7 +20,7 @@
 * 8 - A Motirõ notifica o cuidador.
 * 9 - A Motirõ registra a solicitação.
 * 10 - O cliente recebe um comprovante da solicitação.
-**Fim do caso de uso.**
+* 11 - **Fim do caso de uso.**
 
 
 ---
