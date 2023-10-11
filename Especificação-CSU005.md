@@ -17,14 +17,14 @@
 
 ---
 ## CSU005 - Fluxo Alternativo
-3.1 - O problema não se enquadra em nenhuma categoria. O cliente entra em contato com um atendente e lhe fornece informações sobre o problema.
-* 3.1.1a - O cliente consegue resolver o problema.
-* 3.1.1b - O cliente não consegue resolver o problema.
+4.1 - O problema não se enquadra em nenhuma categoria. O cliente entra em contato com um atendente e lhe fornece informações sobre o problema.
+* 4.1.1a - O cliente consegue resolver o problema.
+* 4.1.1b - O cliente não consegue resolver o problema.
 
-5.1 O problema não é resolvido. O cliente entra em contato com um atendente e lhe fornece informações sobre o problema.
-* 5.1.1a - O cliente consegue resolver o problema.
-* 5.1.1b - O cliente não consegue resolver o problema.
+6.1 O problema não é resolvido. O cliente entra em contato com um atendente e lhe fornece informações sobre o problema.
+* 6.1.1a - O cliente consegue resolver o problema.
+* 6.1.1b - O cliente não consegue resolver o problema.
 ---
 ## CSU005 - Fluxo de exceção
-3.2 - O cliente desiste de resolver o problema.
+4.2 - O cliente desiste de resolver o problema.
 
