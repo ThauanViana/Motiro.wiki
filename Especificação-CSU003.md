@@ -28,10 +28,10 @@
 ---
 ## CSU003 - Fluxo de exceção
 * * 3.1 - Pagamento não realizado até o tempo limite.
-* *  3.1.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
+  *  3.1.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
 
 * * 3.2 - Cliente cancela o pagamento.
-* *  3.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
+  *  3.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
 
 * * 4.2 - Confirmação do pagamento não realizada até o tempo limite.
-* *  4.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
+  *  4.2.1 - A solicitação referente ao pagamento é cancelada. Notifica ao cliente e ao cuidador que a solicitação foi cancelada.
