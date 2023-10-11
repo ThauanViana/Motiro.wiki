@@ -85,9 +85,9 @@
 * ## Seção de pedidos
 <font size = '5'>(Feito por Thauan)</font> 
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/d80783a9-82fe-45cf-9804-bf8c6aec4c46" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/ebb9d2fa-554a-45f7-a558-d042900a6675" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/4932011f-81ee-4e92-ad40-f5192103a229" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/5b713aca-837f-4eec-9a85-bfba4fb8171e" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/4c38151d-4fbc-469c-9abe-c50cb1cb1688" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/5d584e32-3d5d-4f5d-b794-96236bffb3ca" width="33%">
 </p>
 
 
