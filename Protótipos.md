@@ -9,11 +9,15 @@
 
 * ## Home
 <font size = '5'>(Feito por Thauan)</font>  
+![fK5iRWDR2h]()
+![oxf2nRaBvK]()
+
 
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/c6ce1818-6603-461e-89ec-0da7c6db5255" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" width="33%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" width="33%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8b962fc1-1dc1-4e55-9871-ee8208749704" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8d60f3d0-3d8e-4c3c-9f19-1ddd16a46eb7" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/037d2cae-fce8-48b8-85dc-b32198420bf1" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/3da1d7b0-79ac-4317-a0ef-a4d108ce4bd3" width="20%">
 </p>
 
 
@@ -28,11 +32,12 @@
 
 * Outro caminho para continuar a solicitação  
   
+
 <p align="left">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/8a531cb0-efc7-4fb6-8389-ac2d80cf931e" width="20%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/efd4e2f3-b5ba-4319-8ab3-c7ba61202e13" width="20%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/f5a1cead-4964-4034-ad73-b7c0299bc98a" width="20%">
-  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/b5e88506-49ed-43e9-b56b-97f67b379aa4" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/40973d2c-72e4-4c2f-9b50-e25a39deae20" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/ea1a9955-6893-47ca-9492-d25a22fb45c8" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/70e220b3-f211-4992-8af5-8c75294a0193" width="20%">
+  <img src="https://github.com/ThauanViana/Motiro/assets/97410682/12b899ca-39e8-4634-9e73-0d534413d199" width="20%">
 </p>
 
 * Finalizando a solicitação  
