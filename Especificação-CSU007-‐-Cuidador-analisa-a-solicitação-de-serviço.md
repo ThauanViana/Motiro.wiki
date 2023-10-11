@@ -1,0 +1,27 @@
+|  | **CSU007 - Cuidador analisa a solicitação de serviço** |
+| -------- | ------- |
+| Atores | Cuidador |
+| Sumário | A Motirõ notifica o cuidador de que há uma solicitação pendente para ele, e o mesmo escolhe aceitá-la ou recusá-la. |
+| Pré-condições | 1. O cuidador deve estar autenticado. <br>  2. Deve existir pelo menos uma solicitação pendente.  |
+| Pós-condições  | |
+
+
+---
+## CSU005 - Fluxo Principal
+1 - O Cuidador acessa o campo de serviços.  
+
+2 - O Sistema informa ao cuidador todas as informações dos pedidos pendentes.
+* Nome do cliente; Local; Data.
+* Tipo de inabilidade e informações adicionais.
+
+3 - O Cuidador aceita a solicitação.
+
+4 - O Sistema notifica o cliente e remove a solicitação da lista de pendentes.
+
+5 - Fim do caso de uso.
+
+---
+## CSU005 - Fluxo Alternativo
+3.1 - O Cuidador recusa a solicitação.
+* 3.1.1 - O Sistema notifica o cliente e remove a solicitação da lista de pendentes.
+
