@@ -3,7 +3,7 @@
 | Atores | Cliente/Motirõ |
 | Sumário | O cliente avalia uma solicitação já concluída. |
 | Pré-condições | A solicitação do cliente deve estar totalmente concluída. |
-| Pós-condições  | A solicitação do cliente deve estar avaliada. A nota média de avaliação do cuidador deve estar atualizada. |
+| Pós-condições  | A solicitação do cliente deve estar avaliada. A nota média de avaliação do cuidador que cumpriu a solicitação deve estar atualizada. |
 
 
 ---
@@ -12,7 +12,7 @@
 | -------- | ------- |
 | 1 - Verifica uma solicitação já concluída. | 2 - Mostra a possibilidade de avaliar a solicitação. |
 | 3 - Avalia a solicitação. | 4 - Atualiza a solicitação com a nova avaliação. |
-| | 5 - Atualiza a nota média das solicitações do cuidador para incluir a nova avaliação. |
+| | 5 - Atualiza a nota média das solicitações do cuidador que cumpriu a solicitação para incluir a nova avaliação. |
 | **Fim do caso de uso.**||
 
 
