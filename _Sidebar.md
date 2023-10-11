@@ -13,4 +13,4 @@
 ---
 * [Especificação | CSU002 - Solicitar Cuidador](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU002)
 * [Especificação | CSU003 - Realizar Pagamento](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU003)
-* [Especificação | CSU007 - Aceitar pedido](https://github.com/ThauanViana/Motiro/wiki/Especificação-CSU003)
+* [Especificação | CSU007 - Aceitar pedido](https://github.com/ThauanViana/Motiro/wiki/Especifica%C3%A7%C3%A3o-CSU007-%E2%80%90-Aceitar-Pedido)
