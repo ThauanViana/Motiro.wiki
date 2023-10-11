@@ -27,7 +27,7 @@
 6.1 - Pagamento não realizado por erro no processo de transação
 * 6.1.1 - Notifica o cliente da não efetuação do pagamento por algum problema.
 * 6.1.2 - Informa a natureza do problema (conexão, informações de pagamento inválidas, etc) e possíveis formas de o corrigir.
-* 6.1.2 - Retorna ao passo 2.
+* 6.1.3 - Retorna ao passo 2.
 
 
 ---
