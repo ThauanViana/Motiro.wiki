@@ -8,16 +8,16 @@
 
 ---
 ## CSU002 - Fluxo Principal
-1 - O cliente solicita um cuidador.
-2 - A Motirõ requisita as informações do pedido.
-3 - O cliente informa os dados do pedido.
-4 - A Motirõ realiza a validação dos dados.
-5 - A Motirõ seleciona cuidadores disponíveis que atendem os requisitos.
-6 - A Motirõ mostra as informações relevantes dos cuidadores selecionados.
-7 - O cliente escolhe um dos cuidadores disponíveis.
-8 - A Motirõ notifica o cuidador.
-9 - A Motirõ registra a solicitação.
-10 - O cliente recebe um comprovante da solicitação.
+* 1 - O cliente solicita um cuidador.
+* 2 - A Motirõ requisita as informações do pedido.
+* 3 - O cliente informa os dados do pedido.
+* 4 - A Motirõ realiza a validação dos dados.
+* 5 - A Motirõ seleciona cuidadores disponíveis que atendem os requisitos.
+* 6 - A Motirõ mostra as informações relevantes dos cuidadores selecionados.
+* 7 - O cliente escolhe um dos cuidadores disponíveis.
+* 8 - A Motirõ notifica o cuidador.
+* 9 - A Motirõ registra a solicitação.
+* 10 - O cliente recebe um comprovante da solicitação.
 **Fim do caso de uso.**
 
 
