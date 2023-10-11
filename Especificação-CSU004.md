@@ -22,5 +22,5 @@
 
 ---
 ## CSU004 - Fluxo de exceção
-3.1 - O cliente cancela a avaliação da solicitação.
-* 3.1.1 - A atualização da avaliação do cliente é cancelada.
+4.1 - O cliente cancela a avaliação da solicitação.
+* 4.1.1 - A atualização da avaliação do cliente é cancelada.
