@@ -10,4 +10,5 @@
 * Diagrama que mostra o processo de cadastro do cliente
 ![ImageGlass_WAcCYuA3hI](https://github.com/ThauanViana/Motiro/assets/97410682/8728c9de-f394-46f3-943c-92858ad174de)
 
-
+# Liberação de agenda do cuidador
+![chrome_Q5q3PIwudR](https://github.com/ThauanViana/Motiro/assets/97410682/7f83c3cd-9229-4ed0-ba14-134a92616849)
