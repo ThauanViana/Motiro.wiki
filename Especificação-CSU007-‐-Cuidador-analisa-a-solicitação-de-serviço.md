@@ -1,9 +1,11 @@
+## (Feito por Thauan)
+
 |  | **CSU007 - Cuidador analisa a solicitação de serviço** |
 | -------- | ------- |
 | Atores | Cuidador |
 | Sumário | A Motirõ notifica o cuidador de que há uma solicitação pendente para ele, e o mesmo escolhe aceitá-la ou recusá-la. |
 | Pré-condições | 1. O cuidador deve estar autenticado. <br>  2. Deve existir pelo menos uma solicitação pendente.  |
-| Pós-condições  | A Motirõ notifica o cliente. |
+| Pós-condições  | A Motirõ notifica o cliente sobre o estado da solicitação. |
 
 
 ---
