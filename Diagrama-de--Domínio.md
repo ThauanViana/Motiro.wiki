@@ -19,7 +19,7 @@
 | -------- | ------- |
 | ID_solicitação| ID único da solicitação |
 | Endereço | Endereço do solicitante |
-| Período_cuidado | Período em que o solicitante necessita do cuidado (Horário e dia(s)) |
+| Período_cuidado | Período em que o solicitante necessita do cuidado (Dia(s) e horário) |
 | Tipo_inabilidade | Tipo de inabilidade que o solicitante ou a pessoa para a qual ele está solicitando possui |
 | Laudo | Laudo médico comprovando a inabilidade |
 | Informações_adicionais | Informações adicionais da solicitação |
