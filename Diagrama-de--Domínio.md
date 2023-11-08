@@ -26,6 +26,7 @@
 | Laudo | Laudo médico comprovando a inabilidade |
 | Informações_adicionais | Informações adicionais da solicitação |
 | Status_solicitação | Status da solicitação (Pagamento pendente; em andamento; concluída) |
+| Avaliação_serviço | O solicitante avalia o cuidador ao final do serviço. |
 ---
 # Classe Pagamento
 
