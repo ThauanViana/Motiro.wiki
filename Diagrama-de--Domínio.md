@@ -1,4 +1,4 @@
-![chrome_qZiNnCebGq](https://github.com/ThauanViana/Motiro/assets/97410682/4f8cee06-585b-425a-ba58-663355d8fbfc)
+![diagrama2](https://github.com/ThauanViana/Motiro/assets/97410682/ccc93207-22b3-4834-b549-1a31e3edc60b)
 
 
 
