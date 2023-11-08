@@ -8,6 +8,7 @@
 
 | Atores | Descrição |
 | -------- | ------- |
+| ID_solicitante | ID único do solicitante |
 | Nome | Nome completo do solicitante |
 | E-mail | E-mail do solicitante |
 | Telefone | Telefone do solicitante |
@@ -56,3 +57,22 @@
 | -------- | ------- |
 | ID_agenda | ID único da agenda |
 | Dias_disponivel | Dias em que o cuidador estará disponível para oferecer seus serviços.|
+---
+# Classe Pedido_Afiliação
+
+### A classe pedido_afiliação armazena as informações do processo de afiliação do cuidador à plataforma.
+
+| Atores | Descrição |
+| -------- | ------- |
+| ID_pedido | ID único do pedido de afiliação |
+| Status | Status do pedido. (Concluído; Em andamento; Recusado) |
+---
+# Classe Avaliador
+
+### A classe avaliador armazena as informações da pessoa que avalia os pedidos de afiliação.
+
+| Atores | Descrição |
+| -------- | ------- |
+| ID_avaliador | ID único do avaliador |
+| Nome | Nome Completo do avaliador. |
+
