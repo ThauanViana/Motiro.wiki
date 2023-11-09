@@ -1,4 +1,5 @@
-![diagrama2](https://github.com/ThauanViana/Motiro/assets/97410682/ccc93207-22b3-4834-b549-1a31e3edc60b)
+![diagrama3](https://github.com/ThauanViana/Motiro/assets/97410682/c43cc024-83f5-457d-89a7-74dda24bb47d)
+
 
 
 
