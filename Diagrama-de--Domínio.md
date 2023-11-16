@@ -56,6 +56,15 @@
 | -------- | ------- |
 | Código PIX | Chave PIX do solicitante |
 ---
+# Classe Conta Bancária
+
+### A classe conta bancária representa as informações bancárias do cuidador.
+
+| Atores | Descrição |
+| -------- | ------- |
+| Número da Conta | Número da conta bancária do cuidador |
+| Agência | Número da agência bancária do cuidador |
+---
 # Classe Cuidador
 
 ### A classe cuidador armazena as informações do cuidador
