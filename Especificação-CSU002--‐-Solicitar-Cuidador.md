@@ -21,7 +21,7 @@
 * 9 - A Motirõ demonstra um comprovante da solicitação.
 * 10 - A Motirõ notifica o cuidador.
 * 11 - O cuidador aceita o serviço.
-* 12 - A Motirõ notifica o cliente sobre a aceitação do serviço.
+* 12 - A Motirõ notifica o cliente sobre a aceitação da solicitação.
 * 13 - O cliente finaliza a solicitação.
 * 14 - **Fim do caso de uso.**
 
