@@ -17,10 +17,13 @@
 * 5 - A Motirõ seleciona cuidadores disponíveis que atendem os requisitos.
 * 6 - A Motirõ mostra as informações relevantes dos cuidadores selecionados.
 * 7 - O cliente escolhe um dos cuidadores disponíveis.
-* 8 - A Motirõ notifica o cuidador.
-* 9 - A Motirõ registra a solicitação.
-* 10 - O cliente recebe um comprovante da solicitação.
-* 11 - **Fim do caso de uso.**
+* 8 - A Motirõ registra a solicitação.
+* 9 - O cliente recebe um comprovante da solicitação.
+* 10 - A Motirõ notifica o cuidador.
+* 11 - O cuidador aceita o serviço.
+* 12 - A Motirõ notifica o cliente sobre a aceitação do serviço.
+* 13 - O cliente finaliza a solicitação.
+* x - **Fim do caso de uso.**
 
 
 ---
