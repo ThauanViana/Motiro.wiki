@@ -23,7 +23,7 @@
 * 11 - O cuidador aceita o serviço.
 * 12 - A Motirõ notifica o cliente sobre a aceitação do serviço.
 * 13 - O cliente finaliza a solicitação.
-* x - **Fim do caso de uso.**
+* 14 - **Fim do caso de uso.**
 
 
 ---
