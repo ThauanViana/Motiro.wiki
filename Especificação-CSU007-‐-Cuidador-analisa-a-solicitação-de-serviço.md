@@ -10,7 +10,7 @@
 
 ---
 ## CSU007 - Fluxo Principal
-1 - O Cuidador acessa o campo de serviços.  
+1 - O Cuidador acessa o campo de serviços pendentes.  
 
 2 - O Sistema informa ao cuidador todas as informações dos pedidos pendentes.
 * Nome do cliente; Local; Data.
